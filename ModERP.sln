@@ -1,0 +1,51 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModERP.Api", "src\ModERP.Api\ModERP.Api.csproj", "{DEEBD672-0129-4D67-AF40-4D8D83C2FC87}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModERP.Shared", "src\ModERP.Shared\ModERP.Shared.csproj", "{BA072D26-3ADC-4E07-8F92-CB8D4F1A0FEA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModERP.Modules.Trucks", "src\ModERP.Modules.Trucks\ModERP.Modules.Trucks.csproj", "{A38DD6D6-71D0-44AA-BB21-9FD5663757C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModERP.Modules.Customers", "src\ModERP.Modules.Customers\ModERP.Modules.Customers.csproj", "{E267606A-8F1D-4D65-8D4E-DE32AED7E4FE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModERP.Tests", "tests\ModERP.Tests\ModERP.Tests.csproj", "{F739C6FA-53F5-4A3B-8A6C-A3A87D1AF2DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModERP.Api.IntegrationTests", "tests\ModERP.Api.IntegrationTests\ModERP.Api.IntegrationTests.csproj", "{8B515687-3E1C-4BDA-859A-4A2D6291D123}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DEEBD672-0129-4D67-AF40-4D8D83C2FC87}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DEEBD672-0129-4D67-AF40-4D8D83C2FC87}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DEEBD672-0129-4D67-AF40-4D8D83C2FC87}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DEEBD672-0129-4D67-AF40-4D8D83C2FC87}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA072D26-3ADC-4E07-8F92-CB8D4F1A0FEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA072D26-3ADC-4E07-8F92-CB8D4F1A0FEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA072D26-3ADC-4E07-8F92-CB8D4F1A0FEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA072D26-3ADC-4E07-8F92-CB8D4F1A0FEA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A38DD6D6-71D0-44AA-BB21-9FD5663757C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A38DD6D6-71D0-44AA-BB21-9FD5663757C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A38DD6D6-71D0-44AA-BB21-9FD5663757C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A38DD6D6-71D0-44AA-BB21-9FD5663757C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E267606A-8F1D-4D65-8D4E-DE32AED7E4FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E267606A-8F1D-4D65-8D4E-DE32AED7E4FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E267606A-8F1D-4D65-8D4E-DE32AED7E4FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E267606A-8F1D-4D65-8D4E-DE32AED7E4FE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F739C6FA-53F5-4A3B-8A6C-A3A87D1AF2DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F739C6FA-53F5-4A3B-8A6C-A3A87D1AF2DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F739C6FA-53F5-4A3B-8A6C-A3A87D1AF2DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F739C6FA-53F5-4A3B-8A6C-A3A87D1AF2DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8B515687-3E1C-4BDA-859A-4A2D6291D123}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B515687-3E1C-4BDA-859A-4A2D6291D123}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B515687-3E1C-4BDA-859A-4A2D6291D123}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B515687-3E1C-4BDA-859A-4A2D6291D123}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
