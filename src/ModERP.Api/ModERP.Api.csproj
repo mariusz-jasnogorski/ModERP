@@ -15,4 +15,9 @@
     <ProjectReference Include="..\ModERP.Modules.Trucks\ModERP.Modules.Trucks.csproj" />
     <ProjectReference Include="..\ModERP.Modules.Customers\ModERP.Modules.Customers.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <Content Include="erp.db">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
 </Project>

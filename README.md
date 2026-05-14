@@ -5,7 +5,7 @@ A .NET 10 REST API assignment solution for an ERP-style system. The current impl
 - Trucks
 - Customers
 
-The API is designed as a modular monolith: modules own their business rules and application use cases.
+The API is designed as a modular monolith: modules own their business rules, application use cases and persistence model.
 
 
 ## Architecture
@@ -27,7 +27,7 @@ flowchart LR
 
 - Modular monolith with separate module projects.
 - SQLite database stored as `erp.db` for easy local evaluation.
-- Seed data inserted through EF Core migrations/`HasData`.
+- The repository contains a ready-to-use SQLite `erp.db` file with schema and demo data.
 - Thin controllers, application services for use cases, domain entities for business rules.
 - FluentValidation for request validation.
 - Standardized error responses.
@@ -106,3 +106,18 @@ customers_Customers
 
 This keeps the solution modular while avoiding the operational complexity of
 multiple physical databases during the assignment stage.
+
+
+## Database setup
+
+The project intentionally uses a pre-created SQLite database file:
+
+```text
+src/ModERP.Api/erp.db
+```
+
+The database already contains the required schema and demo data, so the API does
+not run migrations or seed data during startup. This keeps local evaluation simple:
+open the solution, run `ModERP.Api`, and use Swagger.
+
+If you want to reset demo data, replace `erp.db` with the original file from the repository.
